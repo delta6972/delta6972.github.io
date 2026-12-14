@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蓝鲸体育直播_蓝鲸体育直播在线观看_蓝鲸体育赛事直播平台</title>
+<meta name="description" content="蓝鲸体育直播是专注足球、篮球、网球等热门赛事的高清体育直播平台，提供蓝鲸体育直播在线观看、赛程预告、赛事数据与专业解说，随时随地畅享精彩体育赛事。">
+<meta name="keywords" content="蓝鲸体育直播,体育直播,在线观看,赛事直播,足球直播,篮球直播">
+<link rel="canonical" href="https://www.lanjingsports.example/">
+<meta property="og:title" content="蓝鲸体育直播_蓝鲸体育直播在线观看_蓝鲸体育赛事直播平台">
+<meta property="og:description" content="蓝鲸体育直播，高清流畅的体育赛事直播平台，覆盖足球、篮球、网球等热门赛事，提供赛程、数据与专业解说。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "蓝鲸体育直播",
+  "url": "https://www.lanjingsports.example/",
+  "description": "蓝鲸体育直播是专注多项目体育赛事的高清直播平台，覆盖足球、篮球、网球等热门赛事。",
+  "foundingDate": "2019-05-18",
+  "sameAs": ["https://www.lanjingsports.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#0b4f8a;
+  --brand-deep:#083a67;
+  --brand-light:#2f8fd6;
+  --accent:#f2a63b;
+  --accent-soft:#fdf0da;
+  --ink:#1c2a38;
+  --ink-soft:#4a5b6b;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --line:#dbe6ef;
+  --shadow:0 8px 26px rgba(11,79,138,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+h1,h2,h3{line-height:1.3;letter-spacing:.2px}
+h2{font-size:1.65rem;color:var(--brand-deep);margin-bottom:.6rem}
+h3{font-size:1.15rem;color:var(--brand);margin-bottom:.4rem}
+p{margin-bottom:.85rem;color:var(--ink-soft)}
+.section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;
+  background:var(--brand);color:#fff;border:1px solid var(--brand);cursor:pointer;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;font-size:.95rem;
+}
+.btn:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--accent-soft);color:var(--brand-deep)}
+.btn.accent{background:var(--accent);border-color:var(--accent);color:#3a2a08}
+.btn.accent:hover{background:#e0921f;color:#3a2a08}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-deep);white-space:nowrap}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;
+  display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:1.2rem;list-style:none}
+.nav-links a{font-size:.95rem;color:var(--ink);font-weight:500;position:relative;padding:.2rem 0}
+.nav-links a:hover{color:var(--brand);text-decoration:none}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-3px;width:0;height:2px;background:var(--accent);transition:width .25s ease;
+}
+.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:.6rem}
+.menu-toggle{
+  display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);position:relative;transition:.2s}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-deep);transition:.2s}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  background:linear-gradient(120deg,#083a67 0%,#0b4f8a 55%,#2f8fd6 100%);
+  color:#fff;padding:3.6rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,166,59,.35),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.3rem;color:#fff;margin-bottom:.9rem}
+.hero .lead{color:#e2eefa;font-size:1.05rem;margin-bottom:1.4rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.badge{
+  font-size:.82rem;padding:.32rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf4ff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.hero-actions .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/10;object-fit:cover}
+.hero-card p{color:#dbe9f7;font-size:.85rem;margin:.7rem 0 0}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5f56;margin-right:.4rem;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:-1.8rem;position:relative;z-index:2}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:200px;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand-light);outline:none;box-shadow:0 0 0 3px rgba(47,143,214,.18)}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.3rem}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd9ee}
+.card .thumb{position:relative}
+.card .thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(8,58,103,.86);color:#fff;font-size:.75rem;
+  padding:.2rem .6rem;border-radius:6px;letter-spacing:.03em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.9rem;margin-bottom:.7rem}
+.meta{font-size:.8rem;color:#7b8b9b;display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:.8rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--brand-deep)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a26a0b;font-weight:600}
+.fav-btn{
+  background:transparent;border:none;cursor:pointer;font-size:.85rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.fav-btn.on{color:var(--accent);font-weight:700}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature-list{list-style:none;margin-top:1rem}
+.feature-list li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.95rem}
+.feature-list li::before{
+  content:"";position:absolute;left:0;top:.6em;width:9px;height:9px;border-radius:3px;
+  background:var(--accent);transform:rotate(45deg);
+}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.93rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef5fb;color:var(--brand-deep);font-weight:700;font-size:.85rem;letter-spacing:.04em}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f9fcff}
+.status{font-size:.78rem;padding:.14rem .55rem;border-radius:999px;background:#e6f4ea;color:#1c7a3d;font-weight:600}
+.status.soon{background:var(--accent-soft);color:#a26a0b}
+
+/* news + aside */
+.news-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:1.6rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;margin-bottom:1rem;transition:.2s}
+.news-item:hover{border-color:#bfd9ee;box-shadow:var(--shadow)}
+.news-item h3{margin-bottom:.3rem}
+.news-item p{font-size:.9rem;margin-bottom:.4rem}
+.news-item .date{font-size:.78rem;color:#8b9aa8}
+.aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.aside-box h3{margin-bottom:.8rem}
+.aside-list{list-style:none}
+.aside-list li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;display:flex;justify-content:space-between;gap:.6rem}
+.aside-list li:last-child{border-bottom:none}
+.aside-list span{color:#8b9aa8;font-size:.8rem;white-space:nowrap}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;margin:0}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(120deg,#083a67,#0b4f8a 60%,#2f8fd6);color:#fff;
+  border-radius:var(--radius);padding:2.4rem 1.6rem;text-align:center;margin:2rem 0 0;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#dfeefa}
+.cta-band .btn.accent{margin-top:.8rem}
+
+/* footer */
+.site-footer{background:#0a2c4b;color:#c3d6e6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{color:#a9c1d6;font-size:.88rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#c3d6e6}
+.site-footer a:hover{color:var(--accent);text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa9bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#083a67;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:200;
+  transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero h1{font-size:1.95rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  h2{font-size:1.4rem}
+  .section{padding:2.2rem 0}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .2rem;border-bottom:1px solid #eef4f9;display:block}
+  .menu-toggle{display:flex}
+  .nav-cta .btn{display:none}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero h1{font-size:1.6rem}
+  .hero .lead{font-size:.98rem}
+  .grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr;margin-top:1.2rem}
+  .stat strong{font-size:1.25rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="蓝鲸体育直播首页">
+      <span class="logo-mark" aria-hidden="true">鲸</span>
+      蓝鲸体育直播
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#live">热门直播</a></li>
+        <li><a href="#features">平台优势</a></li>
+        <li><a href="#schedule">赛事日程</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn accent" href="#live">立即观看</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">蓝鲸体育直播，畅享每一场热血赛事</h1>
+        <p class="lead">蓝鲸体育直播专注足球、篮球、网球、羽毛球等热门项目的高清赛事直播，提供多路信号切换、实时比分数据与专业解说，让每一次开球、每一次绝杀都清晰可见。</p>
+        <div class="hero-badges">
+          <span class="badge">高清画质</span>
+          <span class="badge">多路信号</span>
+          <span class="badge">实时数据</span>
+          <span class="badge">专业解说</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn accent" href="#live">进入直播大厅</a>
+          <a class="btn ghost" href="#schedule">查看今日赛程</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=780&q=70" alt="蓝鲸体育直播赛事现场氛围，观众在看台为比赛欢呼" loading="lazy" width="780" height="490">
+        <p><span class="live-dot" aria-hidden="true"></span>正在直播：城市篮球联赛总决赛第三场</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="wrap">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stat"><strong>1200+</strong><span>年均直播场次</span></div>
+      <div class="stat"><strong>28</strong><span>覆盖运动项目</span></div>
+      <div class="stat"><strong>99.6%</strong><span>播放稳定率</span></div>
+      <div class="stat"><strong>7×24</strong><span>客服与技术支持</span></div>
+    </div>
+  </div>
+
+  <!-- LIVE -->
+  <section class="section" id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">LIVE 直播间</span>
+        <h2 id="liveTitle">蓝鲸体育直播热门赛事推荐</h2>
+        <p>从职业联赛到全民赛事，蓝鲸体育直播精选当日最具看点的对决。可按项目筛选，也可搜索你关心的球队与赛事名称，快速找到想看的直播。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="足球">足球</button>
+        <button class="chip" data-cat="篮球">篮球</button>
+        <button class="chip" data-cat="网球">网球</button>
+        <button class="chip" data-cat="羽毛球">羽毛球</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索赛事</label>
+          <input type="search" id="searchInput" placeholder="搜索赛事或球队…" aria-label="搜索赛事或球队">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部赛事，共 6 场。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="篮球" data-name="城市篮球联赛总决赛 飞鹰队 海港队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=640&q=70" alt="城市篮球联赛总决赛蓝鲸体育直播画面" loading="lazy" width="640" height="360">
+            <span class="tag">篮球 · 直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>城市篮球联赛总决赛 · 第三场</h3>
+            <p>飞鹰队与海港队大比分战成 1:1，第三场成为系列赛转折点。蓝鲸体育直播提供战术视角与实时数据面板，看后卫线如何拆解联防。</p>
+            <div class="meta"><span>19:35 开赛</span><span>多路信号</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0" aria-pressed="false">👍 点赞 <b>128</b></button>
+              <button class="fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="足球" data-name="滨海足球超级联赛 蓝湾队 星城队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=640&q=70" alt="滨海足球超级联赛蓝鲸体育直播绿茵赛场" loading="lazy" width="640" height="360">
+            <span class="tag">足球 · 今晚</span>
+          </div>
+          <div class="card-body">
+            <h3>滨海足球超级联赛 · 蓝湾队 vs 星城队</h3>
+            <p>两支进攻风格鲜明的球队正面碰撞，蓝湾队主场保持八轮不败。直播同步呈现跑动距离与传球成功率，帮助观众读懂比赛节奏。</p>
+            <div class="meta"><span>20:00 开赛</span><span>专业解说</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0" aria-pressed="false">👍 点赞 <b>96</b></button>
+              <button class="fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="网球" data-name="城市网球公开赛 女单半决赛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?auto=format&fit=crop&w=640&q=70" alt="城市网球公开赛女单半决赛蓝鲸体育直播" loading="lazy" width="640" height="360">
+            <span class="tag">网球 · 明日</span>
+          </div>
+          <div class="card-body">
+            <h3>城市网球公开赛 · 女单半决赛</h3>
+            <p>底线相持与网前截击的较量，两位选手本赛季已三次交手。蓝鲸体育直播带来慢动作回放与落点分布图，细看每一分的技术细节。</p>
+            <div class="meta"><span>14:00 开赛</span><span>技术统计</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0" aria-pressed="false">👍 点赞 <b>74</b></button>
+              <button class="fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="羽毛球" data-name="羽联巡回赛 男双决赛">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?auto=format&fit=crop&w=640&q=70" alt="羽联巡回赛男双决赛蓝鲸体育直播现场" loading="lazy" width="640" height="360">
+            <span class="tag">羽毛球 · 明日</span>
+          </div>
+          <div class="card-body">
+            <h3>羽联巡回赛 · 男子双打决赛</h3>
+            <p>速度与默契的极致对抗，攻防转换往往在三次击球内完成。直播间提供分贝环境音与多机位切换，感受现场每一次扣杀的爆发力。</p>
+            <div class="meta"><span>16:20 开赛</span><span>多机位</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0" aria-pressed="false">👍 点赞 <b>63</b></button>
+              <button class="fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="篮球" data-name="青年篮球邀请赛 新锐队 未来队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=640&q=70" alt="青年篮球邀请赛蓝鲸体育直播球场" loading="lazy" width="640" height="360">
+            <span class="tag">篮球 · 预告</span>
+          </div>
+          <div class="card-body">
+            <h3>青年篮球邀请赛 · 新锐队 vs 未来队</h3>
+            <p>青年梯队新秀集中亮相，转换进攻节奏极快。蓝鲸体育直播为观众梳理重点球员的赛季成长曲线，提前认识未来的赛场主角。</p>
+            <div class="meta"><span>周六 15:00</span><span>新秀观察</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0" aria-pressed="false">👍 点赞 <b>41</b></button>
+              <button class="fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="足球" data-name="城市足球杯 八强战 城北队 江畔队">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=640&q=70" alt="城市足球杯八强战蓝鲸体育直播看台画面" loading="lazy" width="640" height="360">
+            <span class="tag">足球 · 预告</span>
+          </div>
+          <div class="card-body">
+            <h3>城市足球杯 · 八强战</h3>
+            <p>淘汰赛一场定胜负，城北队擅长定位球，江畔队则依靠边路速度。直播间将同步呈现角球与任意球的战术站位示意。</p>
+            <div class="meta"><span>周日 19:30</span><span>战术图解</span></div>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0" aria-pressed="false">👍 点赞 <b>57</b></button>
+              <button class="fav-btn" data-fav="0" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="featureTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">WHY US</span>
+        <h2 id="featureTitle">为什么选择蓝鲸体育直播</h2>
+        <p>蓝鲸体育直播并不只是把比赛搬到屏幕上。平台围绕“看得清、看得懂、看得方便”打磨观看体验，从信号稳定到数据解读，都为长期陪伴球迷而设计。</p>
+        <ul class="feature-list">
+          <li><strong>稳定流畅的播放体验：</strong>多节点分发与自适应码率，网络波动时自动降档，避免关键回合卡顿。</li>
+          <li><strong>看得懂的专业解说：</strong>解说团队覆盖不同项目，兼顾战术讲解与观赛氛围，新手也能快速入门。</li>
+          <li><strong>实时数据与图文同步：</strong>比分、控球、跑动、命中率等数据与画面同屏，复盘时也能回看关键节点。</li>
+          <li><strong>多终端一致体验：</strong>手机、平板、桌面端自适应布局，收藏与观看记录随账号同步。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=760&q=70" alt="观众通过多终端观看蓝鲸体育直播比赛的场景" loading="lazy" width="760" height="500">
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section" id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">SCHEDULE</span>
+        <h2 id="scheduleTitle">蓝鲸体育直播近期赛事日程</h2>
+        <p>以下为近期重点赛事安排，赛程可能因天气或赛事组织方调整而变化，蓝鲸体育直播会在开赛前同步最新时间。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">蓝鲸体育直播近期赛事日程表</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">赛事</th><th scope="col">对阵</th><th scope="col">项目</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>12月3日</td><td>城市篮球联赛总决赛</td><td>飞鹰队 vs 海港队</td><td>篮球</td><td><span class="status">直播中</span></td></tr>
+            <tr><td>12月3日</td><td>滨海足球超级联赛</td><td>蓝湾队 vs 星城队</td><td>足球</td><td><span class="status soon">即将开始</span></td></tr>
+            <tr><td>12月4日</td><td>城市网球公开赛</td><td>女单半决赛</td><td>网球</td><td><span class="status soon">未开始</span></td></tr>
+            <tr><td>12月4日</td><td>羽联巡回赛</td><td>男子双打决赛</td><td>羽毛球</td><td><span class="status soon">未开始</span></td></tr>
+            <tr><td>12月7日</td><td>青年篮球邀请赛</td><td>新锐队 vs 未来队</td><td>篮球</td><td><span class="status soon">未开始</span></td></tr>
+            <tr><td>12月8日</td><td>城市足球杯八强战</td><td>城北队 vs 江畔队</td><td>足球</td><td><span class="status soon">未开始</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NEWS</span>
+        <h2 id="newsTitle">赛事资讯与观赛解读</h2>
+        <p>蓝鲸体育直播编辑团队持续关注各项目动态，为观众整理赛事前瞻、赛后复盘与观赛指南，让每场比赛都值得被认真讨论。</p>
+      </div>
+      <div class="news-grid">
+        <div>
+          <article class="news-item">
+            <h3>总决战线上的防守博弈</h3>
+            <p>飞鹰队在前两场系列赛中不断调整外线轮转，海港队则尝试用高位策应制造错位。第三场的胜负关键，可能在于替补阵容的犯规控制与篮板保护。蓝鲸体育直播将在直播中同步展示两队的防守效率对比。</p>
+            <span class="date">2026年12月3日 · 篮球观察</span>
+          </article>
+          <article class="news-item">
+            <h3>蓝湾队主场不败背后的节奏控制</h3>
+            <p>蓝湾队近八轮主场保持不败，靠的不是一味提速，而是中场的耐心倒脚与边路的突然加速。面对擅长抢开局的星城队，前十五分钟的处理球质量将直接决定比赛走向，蓝鲸体育直播将提供传球网络图。</p>
+            <span class="date">2026年12月2日 · 足球前瞻</span>
+          </article>
+          <article class="news-item">
+            <h3>硬地赛场上的落点选择</h3>
+            <p>城市网球公开赛进入半决赛阶段，选手在底线的落点选择愈发谨慎。数据显示，本赛事二发得分率与网前成功率呈明显正相关，主动上网正在成为打破僵局的有效手段，观众可通过蓝鲸体育直播查看实时落点分布。</p>
+            <span class="date">2026年12月1日 · 网球解析</span>
+          </article>
+          <article class="news-item">
+            <h3>男双决赛：三次击球内的攻防转换</h3>
+            <p>羽联巡回赛男双项目节奏极快，接发球抢攻与中场平抽挡构成主要得分手段。两对组合都擅长压缩对手反应时间，直播中的多机位回放能更清楚呈现站位与分工的细节。</p>
+            <span class="date">2026年12月1日 · 羽毛球视角</span>
+          </article>
+        </div>
+        <aside class="aside-box" aria-labelledby="asideTitle">
+          <h3 id="asideTitle">观赛小贴士</h3>
+          <ul class="aside-list">
+            <li><span>提前 10 分钟进入直播间，避免开赛瞬时拥堵。</span></li>
+            <li><span>信号不畅时尝试切换清晰度或备用线路。</span></li>
+            <li><span>收藏关注的球队，赛程更新会有提示。</span></li>
+            <li><span>用数据面板辅助观赛，更容易读懂战术变化。</span></li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.85rem">蓝鲸体育直播建议在稳定网络环境下观看高清信号，获得更完整的观赛体验。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">蓝鲸体育直播常见问题</h2>
+        <p>关于观看方式、信号切换和账号功能的高频疑问，集中整理如下，帮助你更快上手。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">蓝鲸体育直播支持哪些终端观看？</button>
+        <div class="faq-a"><p>蓝鲸体育直播采用响应式页面设计，手机浏览器、平板与桌面端均可直接观看。页面会根据屏幕宽度自动调整布局，竖屏可看文字直播与数据，横屏获得更完整的比赛画面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">观看过程中出现卡顿怎么办？</button>
+        <div class="faq-a"><p>可以先切换清晰度，或点击播放器旁的备用线路。若仍不流畅，建议检查本地网络，或在非高峰时段再次进入。蓝鲸体育直播的多节点分发会在网络波动时自动调整码率。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何第一时间收到开赛提醒？</button>
+        <div class="faq-a"><p>在赛事卡片上点击“收藏”，即可把关注的比赛加入收藏列表。开赛前会在页面内给出提示，你也可以配合日程表提前安排观赛时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">直播间里的数据面板怎么理解？</button>
+        <div class="faq-a"><p>数据面板用于辅助观赛，包含比分、控球、投篮命中率、跑动距离等指标。不同项目的指标口径不同，建议结合画面与解说一起理解，不必过度依赖单一数字。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">赛程时间会变动吗？</button>
+        <div class="faq-a"><p>受天气、场地与赛事组织安排影响，少量比赛时间可能调整。蓝鲸体育直播会在页面与日程表中同步更新，并以开赛前的提示信息为准。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap" aria-label="进入蓝鲸体育直播">
+    <div class="cta-band">
+      <h2>下一场比赛，就在蓝鲸体育直播</h2>
+      <p>打开页面即可进入直播大厅，选一场你关心的赛事，和万千球迷一起感受现场热度。</p>
+      <a class="btn accent" href="#live">前往直播大厅</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>蓝鲸体育直播</h3>
+        <p>专注多项目体育赛事的高清直播平台，提供足球、篮球、网球、羽毛球等赛事直播、赛程与数据解读，陪伴球迷的每一个比赛日。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#live">热门直播</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#schedule">赛事日程</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门项目</h3>
+        <ul>
+          <li><a href="#live">足球直播</a></li>
+          <li><a href="#live">篮球直播</a></li>
+          <li><a href="#live">网球直播</a></li>
+          <li><a href="#live">羽毛球直播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#schedule">赛程说明</a></li>
+          <li><a href="#news">观赛指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蓝鲸体育直播 · 高清赛事直播平台</span>
+      <span>页面内容为赛事资讯展示，赛程与时间以实际开赛为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  // 分类筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var kwOk = (!kw || name.indexOf(kw) !== -1 || cat.toLowerCase().indexOf(kw) !== -1);
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var label = activeCat === 'all' ? '全部项目' : activeCat + '项目';
+    if(kw){
+      filterNote.textContent = '筛选“' + searchInput.value.trim() + '”：' + label + '，共 ' + shown + ' 场赛事。';
+    }else{
+      filterNote.textContent = '当前展示' + (activeCat === 'all' ? '全部赛事' : label + '赛事') + '，共 ' + shown + ' 场。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      b.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞这场直播' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏，开赛前会提醒你' : '已从收藏中移除');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 初始渲染
+  applyFilter();
+})();
+</script>
+</body>
+          </html>
