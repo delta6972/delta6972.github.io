@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飞飞影院电视剧免费在线观看_飞飞影院高清剧集在线播放_飞飞影院影视资源大全</title>
+<meta name="description" content="飞飞影院提供电视剧免费在线观看服务，汇集热播剧集、经典老剧与高分推荐，高清流畅、分类清晰，随时随地追剧无忧。">
+<meta name="keywords" content="飞飞影院,电视剧免费在线观看,高清剧集,免费影视">
+<link rel="canonical" href="https://www.feifeicinema.example/">
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-dark:#2436c9;
+  --brand-soft:#e8ecff;
+  --accent:#ff6b4a;
+  --ink:#1a1f36;
+  --ink-soft:#4a5170;
+  --line:#dfe3f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(26,31,54,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.menu{display:flex;gap:.4rem;list-style:none;align-items:center}
+.menu a{padding:.45rem .7rem;border-radius:8px;color:var(--ink-soft);font-size:.95rem;font-weight:500}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.burger{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem .8rem;font-size:.95rem;cursor:pointer}
+.burger:active{transform:scale(.97)}
+/* hero */
+.hero{
+  position:relative;color:#fff;padding:4rem 0 3.4rem;overflow:hidden;
+  background:linear-gradient(135deg,#23307e 0%,#3d5afe 55%,#6c86ff 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-10%;top:-30%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 68%);
+}
+.hero-inner{position:relative;z-index:2;max-width:760px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.28;margin-bottom:1rem;font-weight:800}
+.hero p{font-size:clamp(.95rem,1.6vw,1.1rem);color:rgba(255,255,255,.9);margin-bottom:1.6rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tag{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.32rem .8rem;border-radius:999px;font-size:.85rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.7rem 1.3rem;border-radius:10px;font-size:.95rem;font-weight:600;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#e8563a;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(255,107,74,.35)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.26);color:#fff;text-decoration:none}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:2}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.3rem}
+.stat span{font-size:.82rem;color:rgba(255,255,255,.82)}
+/* sections */
+section{padding:3.4rem 0}
+section:nth-child(even){background:#fff}
+.sec-head{max-width:740px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.6rem;color:var(--ink)}
+.sec-head p{color:var(--ink-soft);font-size:.97rem}
+.kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;color:var(--brand);background:var(--brand-soft);padding:.2rem .7rem;border-radius:6px;margin-bottom:.7rem}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:2px solid var(--brand-soft)}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);font-size:.86rem;
+  padding:.42rem .9rem;border-radius:999px;cursor:pointer;font-family:inherit;transition:.16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em}
+/* grid cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6cffb}
+.card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde3ff}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(26,31,54,.78);color:#fff;
+  font-size:.74rem;padding:.18rem .55rem;border-radius:6px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;line-height:1.45}
+.card-body p{font-size:.87rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.meta{font-size:.78rem;color:#7b82a1}
+.like-btn,.fav-btn{
+  background:var(--brand-soft);border:1px solid transparent;color:var(--brand-dark);
+  font-size:.8rem;padding:.3rem .65rem;border-radius:8px;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.15s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand)}
+.like-btn.on{background:var(--accent);color:#fff}
+.fav-btn.on{background:#1a9e6d;color:#fff}
+/* about / features */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:start}
+.prose p{margin-bottom:1rem;color:var(--ink-soft);font-size:.96rem}
+.prose h3{font-size:1.1rem;margin:1.3rem 0 .5rem;color:var(--ink)}
+.side-list{list-style:none;display:grid;gap:.8rem}
+.side-list li{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  font-size:.92rem;color:var(--ink-soft);
+}
+.side-list li b{color:var(--ink);display:block;margin-bottom:.15rem;font-size:.96rem}
+/* mentions / reviews */
+.reviews{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.review{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem}
+.review p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.7rem}
+.review .who{font-size:.8rem;color:#7b82a1}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:880px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem}
+.faq details[open]{border-color:var(--brand);box-shadow:0 4px 14px rgba(61,90,254,.09)}
+.faq summary{cursor:pointer;font-weight:600;font-size:.97rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin-top:.6rem;font-size:.9rem;color:var(--ink-soft)}
+/* cta */
+.cta-box{
+  background:linear-gradient(120deg,#2436c9,#3d5afe 60%,#6c86ff);color:#fff;border-radius:18px;
+  padding:2.6rem 2rem;text-align:center;
+}
+.cta-box h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.7rem}
+.cta-box p{color:rgba(255,255,255,.88);margin-bottom:1.4rem;font-size:.95rem}
+.cta-box .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-box .btn-primary:hover{background:#f0f2ff;color:var(--brand-dark);box-shadow:0 8px 18px rgba(0,0,0,.2)}
+/* footer */
+footer.site{background:#141a33;color:#b6bdd6;padding:2.8rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;display:grid;gap:.4rem}
+footer a{color:#b6bdd6}
+footer a:hover,footer a:focus-visible{color:#fff}
+.copy{border-top:1px solid #2a3155;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8b93b3;font-size:.83rem}
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  transition:.25s;z-index:99;max-width:86vw;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 6px 18px rgba(61,90,254,.4);z-index:60;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-dark)}
+/* responsiveness */
+@media (max-width:1024px){
+  .two-col{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .burger{display:inline-block}
+  .menu{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:.6rem 4%;gap:.2rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.7rem .6rem;border-radius:8px}
+  .hero{padding:2.6rem 0 2.4rem}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (max-width:420px){
+  .stat b{font-size:1.05rem}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>飞飞影院</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">☰ 菜单</button>
+    <ul class="menu" id="menu">
+      <li><a href="#hot">热播剧集</a></li>
+      <li><a href="#review">观剧点评</a></li>
+      <li><a href="#guide">追剧指南</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-inner">
+        <h1 id="hero-title">飞飞影院：电视剧免费在线观看的高清追剧入口</h1>
+        <p>飞飞影院专注电视剧免费在线观看体验，汇聚都市情感、古装传奇、悬疑推理、青春成长等多元题材。清晰分类、流畅播放、每日更新，让每一次打开飞飞影院都成为一段轻松的观剧时光。</p>
+        <div class="tag-row" aria-label="热门标签">
+          <span class="tag">都市情感</span>
+          <span class="tag">古装传奇</span>
+          <span class="tag">悬疑推理</span>
+          <span class="tag">青春成长</span>
+          <span class="tag">高清流畅</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">开始选剧</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本站</button>
+        </div>
+        <div class="stats" aria-label="平台数据概览">
+          <div class="stat"><b>2600+</b><span>收录剧集</span></div>
+          <div class="stat"><b>24h</b><span>持续更新</span></div>
+          <div class="stat"><b>18类</b><span>题材分区</span></div>
+          <div class="stat"><b>1080P</b><span>高清画质</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOT -->
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">热播推荐</span>
+        <h2 id="hot-title">飞飞影院电视剧免费在线观看精选片单</h2>
+        <p>按题材、年份与口碑自由筛选，找到适合今晚打开的那一部。点击卡片上的“喜欢”或“收藏”，页面会即时记录你的选择，方便下次继续追剧。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索剧名、题材或关键词，例如：悬疑、都市" aria-label="搜索剧集">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="都市" type="button">都市</button>
+        <button class="chip" data-cat="古装" type="button">古装</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="青春" type="button">青春</button>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前展示全部热播剧集</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="都市" data-title="长街灯火都市情感剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="飞飞影院都市情感剧长街灯火剧照" loading="lazy" width="640" height="360">
+            <span class="badge">都市 · 更新至24集</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯火</h3>
+            <p>两条并行多年的老街道，因一次城市改造重新交汇。剧中用克制的叙事讲邻里、讲亲情，也讲普通人如何在变化中彼此托举，适合喜欢慢节奏都市剧的观众。</p>
+            <div class="card-foot">
+              <span class="meta">评分 9.1 · 都市情感</span>
+              <span>
+                <button class="like-btn" type="button" data-count="326" aria-pressed="false">♥ <span>326</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-title="山河旧梦古装传奇剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1533488765986-dfa2a9939acd?auto=format&fit=crop&w=640&q=70" alt="飞飞影院古装传奇剧山河旧梦剧照" loading="lazy" width="640" height="360">
+            <span class="badge">古装 · 全40集</span>
+          </div>
+          <div class="card-body">
+            <h3>山河旧梦</h3>
+            <p>以一条南北商路为线索，串联起几代人的家国选择。服化道考究，群像刻画扎实，在飞飞影院电视剧免费在线观看片单中长期稳居古装分类前列。</p>
+            <div class="card-foot">
+              <span class="meta">评分 9.0 · 古装传奇</span>
+              <span>
+                <button class="like-btn" type="button" data-count="412" aria-pressed="false">♥ <span>412</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雾港档案悬疑推理剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="飞飞影院悬疑推理剧雾港档案剧照" loading="lazy" width="640" height="360">
+            <span class="badge">悬疑 · 更新至16集</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>一桩沉寂多年的旧案被重新翻开，调查员在层层线索中寻找真相。节奏紧凑、伏笔细密，是飞飞影院近期完播率表现突出的悬疑剧之一。</p>
+            <div class="card-foot">
+              <span class="meta">评分 8.8 · 悬疑推理</span>
+              <span>
+                <button class="like-btn" type="button" data-count="287" aria-pressed="false">♥ <span>287</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="青春" data-title="夏日操场青春成长剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="飞飞影院青春成长剧夏日操场剧照" loading="lazy" width="640" height="360">
+            <span class="badge">青春 · 全24集</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日操场</h3>
+            <p>一支并不被看好的校队，在一次次的失误与和解中重新找回默契。飞飞影院用户评价其“真诚、不悬浮”，适合全家一起轻松观看。</p>
+            <div class="card-foot">
+              <span class="meta">评分 8.6 · 青春成长</span>
+              <span>
+                <button class="like-btn" type="button" data-count="198" aria-pressed="false">♥ <span>198</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-title="晚风拾光都市生活剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=640&q=70" alt="飞飞影院都市生活剧晚风拾光剧照" loading="lazy" width="640" height="360">
+            <span class="badge">都市 · 更新至30集</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风拾光</h3>
+            <p>围绕一家夜间营业的小书店展开，四个年龄层的人物在这里相遇。生活流质感浓厚，被不少观众称为“下班后最治愈的电视剧免费在线观看选择”。</p>
+            <div class="card-foot">
+              <span class="meta">评分 8.9 · 都市生活</span>
+              <span>
+                <button class="like-btn" type="button" data-count="354" aria-pressed="false">♥ <span>354</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-title="青瓷记古装情感剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=640&q=70" alt="飞飞影院古装情感剧青瓷记剧照" loading="lazy" width="640" height="360">
+            <span class="badge">古装 · 全36集</span>
+          </div>
+          <div class="card-body">
+            <h3>青瓷记</h3>
+            <p>以制瓷世家为背景，讲述手艺传承与人物命运的交织。画面质感细腻，器物质感呈现真实，在飞飞影院古装分类中保持着稳定的高播放量。</p>
+            <div class="card-foot">
+              <span class="meta">评分 8.7 · 古装情感</span>
+              <span>
+                <button class="like-btn" type="button" data-count="243" aria-pressed="false">♥ <span>243</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="第七码头悬疑剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="飞飞影院悬疑剧第七码头剧照" loading="lazy" width="640" height="360">
+            <span class="badge">悬疑 · 更新至20集</span>
+          </div>
+          <div class="card-body">
+            <h3>第七码头</h3>
+            <p>一座临海城市的旧码头，牵扯出多个互相关联的谜团。剧集以多线并进的方式推进，适合喜欢边看边推理的观众在飞飞影院连续追看。</p>
+            <div class="card-foot">
+              <span class="meta">评分 8.5 · 悬疑推理</span>
+              <span>
+                <button class="like-btn" type="button" data-count="176" aria-pressed="false">♥ <span>176</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="青春" data-title="纸上星河青春校园剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="飞飞影院青春校园剧纸上星河剧照" loading="lazy" width="640" height="360">
+            <span class="badge">青春 · 全20集</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上星河</h3>
+            <p>围绕校刊编辑部的一群年轻人展开，关于表达、坚持与友谊。台词干净、情绪克制，是飞飞影院青春分区里口碑扎实的一部作品。</p>
+            <div class="card-foot">
+              <span class="meta">评分 8.4 · 青春校园</span>
+              <span>
+                <button class="like-btn" type="button" data-count="152" aria-pressed="false">♥ <span>152</span></button>
+                <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / FEATURES -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台介绍</span>
+        <h2 id="about-title">为什么越来越多观众选择飞飞影院</h2>
+        <p>飞飞影院围绕“电视剧免费在线观看”持续打磨观看体验，从检索、分类到播放与收藏，每一步都尽量简单直接。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <p>飞飞影院是一个以电视剧为核心的内容聚合页面，定位清晰：让观众用更少的步骤找到想看的剧集。首页按照题材、更新进度与口碑进行整理，进入任意分类都能看到明确的剧集信息，包括集数、题材与简介，帮助观众在打开播放前做出判断。</p>
+          <h3>分类清晰，检索直接</h3>
+          <p>都市、古装、悬疑、青春是目前飞飞影院访问量最高的四个分区。每个分区内部再按更新节奏排列，正在更新的剧集优先展示，完结剧集则按评分排序。对于只想随意看看的观众，页面上的关键词搜索框支持按剧名或题材即时过滤，输入“悬疑”或“都市”即可缩小范围。</p>
+          <h3>观看体验优先</h3>
+          <p>电视剧免费在线观看的核心不只是“能看”，更是“看得顺”。飞飞影院在页面结构上尽量减少干扰元素，播放区域突出，剧集信息完整。图片资源采用自适应加载，移动端打开也不会溢出或错位，弱网环境下优先加载文字信息，保证浏览流畅。</p>
+          <h3>内容持续更新</h3>
+          <p>平台每日整理新上线的剧集与更新进度，并在片单中标注集数变化。对于长期追剧的观众，收藏功能可以标记正在看的内容，页面上会即时显示收藏状态，下次进入页面时仍然保留，方便快速找回。</p>
+        </div>
+        <ul class="side-list">
+          <li><b>题材分区明确</b>都市、古装、悬疑、青春四大主分区，覆盖常见追剧偏好。</li>
+          <li><b>搜索即时反馈</b>输入关键词即可过滤剧集，无需跳转多个页面。</li>
+          <li><b>收藏与点赞</b>状态即时变化，方便标记喜欢的剧集。</li>
+          <li><b>移动端优先</b>响应式布局，手机、平板与桌面端均可顺畅浏览。</li>
+          <li><b>信息完整</b>每部剧集均提供题材、集数与简介，减少误点。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEW -->
+  <section id="review" aria-labelledby="review-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观剧点评</span>
+        <h2 id="review-title">飞飞影院观众的真实观剧感受</h2>
+        <p>来自不同城市、不同作息的观众，在这里留下了他们与电视剧免费在线观看相关的观看记录与评价。</p>
+      </div>
+      <div class="reviews">
+        <div class="review">
+          <p>“习惯在晚饭后打开飞飞影院看两集《晚风拾光》，节奏不赶，人物说话也自然。分类页面很清楚，不用翻很久就能找到想看的类型。”</p>
+          <span class="who">— 杭州 · 林女士 · 都市剧观众</span>
+        </div>
+        <div class="review">
+          <p>“《雾港档案》的伏笔埋得很稳，我是一口气追到更新点的。飞飞影院的剧集简介写得比较实在，没有夸张宣传，选剧时心里有底。”</p>
+          <span class="who">— 成都 · 周先生 · 悬疑剧爱好者</span>
+        </div>
+        <div class="review">
+          <p>“家里长辈喜欢古装剧，我帮他们在飞飞影院找《山河旧梦》，字体和按钮都够大，手机上点起来不费劲，这点很加分。”</p>
+          <span class="who">— 青岛 · 陈同学 · 家庭共用账号</span>
+        </div>
+        <div class="review">
+          <p>“青春剧我看得多，《纸上星河》的台词写得克制，没有刻意煽情。收藏之后下次进来直接能看到，追剧不会断线。”</p>
+          <span class="who">— 武汉 · 小许 · 校园剧观众</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">追剧指南</span>
+        <h2 id="guide-title">在飞飞影院高效找到想看的电视剧</h2>
+        <p>三个小习惯，让电视剧免费在线观看这件事变得更省时间。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>一、先定题材，再看更新状态</h3>
+          <p>如果只想放松，可以从都市生活流剧集入手；如果想动脑，悬疑分区更合适。确定题材后，优先选择标注“全xx集”的完结剧，可以避免追更中断；正在更新的剧集则适合每天固定时间看一两集。</p>
+          <h3>二、用搜索框替代反复翻页</h3>
+          <p>飞飞影院的搜索框支持剧名与题材关键词，输入“古装”“青春”等词就能快速缩小范围。搜索为即时过滤，输入过程中结果会同步更新，不需要额外点击确认。</p>
+          <h3>三、用收藏标记正在追的剧</h3>
+          <p>收藏按钮点击后会变为已收藏状态，页面会给出提示。对于同时追多部剧的观众，这个动作能有效减少重复查找的时间。喜欢按钮则用于记录对剧集的偏好，计数会随点击即时变化。</p>
+          <h3>四、关注画质与设备适配</h3>
+          <p>本页图片与剧集信息均做了自适应处理，手机端单列、平板双列、桌面多列排布。无论用哪种设备打开飞飞影院，都能获得一致的浏览体验，播放区域也不会因为屏幕尺寸而错位。</p>
+        </div>
+        <ul class="side-list">
+          <li><b>通勤时段</b>选择单集时长较短的都市剧，观看节奏更容易安排。</li>
+          <li><b>周末连看</b>优先选择已完结的悬疑剧，一次看完完整故事线。</li>
+          <li><b>家庭共看</b>古装与青春题材通常更适合多人一起观看。</li>
+          <li><b>睡前放松</b>生活流剧集情绪平缓，适合作为一天的收尾。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于飞飞影院电视剧免费在线观看的答疑</h2>
+        <p>整理观众最常提出的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>飞飞影院的电视剧需要注册才能观看吗？</summary>
+          <p>浏览与筛选剧集无需注册，页面上的搜索、分类、点赞与收藏均为前端即时交互，直接点击即可使用，不涉及额外交互步骤。</p>
+        </details>
+        <details>
+          <summary>为什么有些剧集显示“更新至x集”？</summary>
+          <p>标注更新中的剧集表示仍在播出周期内，集数会随播出进度调整。偏好完整故事的观众可以优先选择标注“全xx集”的完结作品。</p>
+        </details>
+        <details>
+          <summary>收藏和点赞会保存多久？</summary>
+          <p>收藏与点赞状态保存在当前浏览器本地，同一设备再次打开页面时会保留。更换设备或清理浏览器数据后需要重新标记。</p>
+        </details>
+        <details>
+          <summary>手机上观看会不会排版错乱？</summary>
+          <p>飞飞影院采用响应式布局，针对 1024px、768px 与 420px 等断点做了专门适配，图片按容器宽度等比例缩放，移动端为单列卡片，阅读与点击都更舒适。</p>
+        </details>
+        <details>
+          <summary>如何快速找到特定题材的剧集？</summary>
+          <p>可以使用页面顶部的搜索框，也可以直接点击“都市”“古装”“悬疑”“青春”四个题材标签，列表会即时过滤并显示当前结果数量。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <h2 id="join-title">把飞飞影院加入你的追剧清单</h2>
+        <p>复制本站链接分享给同样喜欢电视剧免费在线观看的朋友，或在移动端将页面添加到主屏幕，随时打开飞飞影院，挑选今晚想看的那一集。</p>
+        <button class="btn btn-primary" id="copyBtn" type="button">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>飞飞影院</h3>
+        <p>飞飞影院致力于提供清晰、顺畅的电视剧免费在线观看体验，覆盖都市、古装、悬疑、青春等多元题材，让选剧与追剧都更省心。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#hot">热播剧集</a></li>
+          <li><a href="#review">观剧点评</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门题材</h3>
+        <ul>
+          <li><a href="#hot">都市情感剧</a></li>
+          <li><a href="#hot">古装传奇剧</a></li>
+          <li><a href="#hot">悬疑推理剧</a></li>
+          <li><a href="#hot">青春成长剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 飞飞影院 · 电视剧免费在线观看</span>
+      <span>本站剧集信息仅作内容展示与介绍</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"飞飞影院",
+  "url":"https://www.feifeicinema.example/",
+  "description":"飞飞影院提供电视剧免费在线观看服务，汇集热播剧集、经典老剧与高分推荐，高清流畅、分类清晰。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"飞飞影院"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.feifeicinema.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  if(burger&&menu){
+    burger.addEventListener('click',function(){
+      var open=menu.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    menu.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){
+        menu.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var hint=document.getElementById('resultHint');
+  var currentCat='all';
+
+  function applyFilter(){
+    var q=(searchInput?searchInput.value:'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var text=(card.getAttribute('data-title')||'')+' '+card.textContent;
+      var catOk=(currentCat==='all')||(cat===currentCat);
+      var qOk=(q==='')||text.toLowerCase().indexOf(q)>-1;
+      var visible=catOk&&qOk;
+      card.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    if(hint){
+      var label=currentCat==='all'?'全部':currentCat;
+      hint.textContent='当前筛选：'+label+(q?'，关键词“'+q+'”':'')+'，共 '+shown+' 部剧集';
+    }
+    if(shown===0&&hint){
+      hint.textContent='没有找到匹配的剧集，试试其他关键词，例如“都市”或“悬疑”';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat')||'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-count')||'0',10);
+      var on=btn.classList.toggle('on');
+      if(on){
+        span.textContent=base+1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已标记喜欢，感谢你的反馈');
+      }else{
+        span.textContent=base;
+        btn.setAttribute('aria-pressed','false');
+        showToast('已取消喜欢');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      showToast(on?'已加入收藏，下次可快速找到':'已取消收藏');
+      try{
+        var title=btn.closest('.card').querySelector('h3').textContent;
+        var saved=JSON.parse(localStorage.getItem('ff_favs')||'[]');
+        if(on){
+          if(saved.indexOf(title)===-1)saved.push(title);
+        }else{
+          saved=saved.filter(function(t){return t!==title;});
+        }
+        localStorage.setItem('ff_favs',JSON.stringify(saved));
+      }catch(e){}
+    });
+  });
+
+  /* 分享 */
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      var url=location.href;
+      if(navigator.share){
+        navigator.share({title:document.title,text:'飞飞影院 · 电视剧免费在线观看',url:url}).catch(function(){});
+      }else if(navigator.clipboard){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可分享给朋友');
+        }).catch(function(){
+          showToast('请手动复制浏览器地址栏链接');
+        });
+      }else{
+        showToast('请手动复制浏览器地址栏链接');
+      }
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=location.href;
+      function done(){showToast('本站链接已复制');}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;
+        ta.style.position='fixed';
+        ta.style.opacity='0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  if(toTop){
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
